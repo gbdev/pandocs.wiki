@@ -1,5 +1,7 @@
 # Pan Docs document style guide
 
+Document status: **DRAFT**
+
 #### Conventions documentation
 
 A short paragraph introducing and clarifying the conventions used in the document must be placed (and kept updated) in the top of the document.
@@ -35,6 +37,7 @@ TODO
 - Hexadecimal values are uppercase and prefixed with `$`. E.g. `$ABCD`. To prevent clutter, don't use a prefix for hex numbers when it's clear from the context that a number is hexadecimal. For example addresses and lists of opcodes. In those cases, zero pad, even for smaller number. (Eg: 0000-3FFF instead of 0-3FFF.
 - Put a space between numbers and their unit (ISO).
 - Decimal numbers must be written with a decimal point instead of a comma.
+- Binary numbers must be accompanied by the "binary" word.
 
 References:
 - https://superuser.com/questions/938234/size-of-files-in-windows-os-its-kb-or-kb#comment1275467_938259
