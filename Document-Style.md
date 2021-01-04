@@ -27,10 +27,11 @@ References:
 
 #### Units and prefixes:
 
-- Use ?? prefixes. E.g.:
+Use Binary Prefixes (Ki, Mi) for Bytes. E.g.:
 
 ```
-TODO
+1 MiB = 2^20 bytes = 1,048,576 bytes
+1 KiB = 2^10 bytes = 1,024 bytes
 ```
 
 - Abbreviate bytes as B when used with a prefix. Spell out bits as bits, even when used with a prefix to avoid ambiguity. When used as a unit suffix, unit names are always singular, so it should be "20 kbit", not "20 kbits". (Also, "bytes" as a word is fine, just like "30 meters" is a valid way of talking about that length. But "Mbyte" and the like should go away.)
