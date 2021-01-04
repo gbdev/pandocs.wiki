@@ -1,6 +1,7 @@
 # Pan Docs document style guide
 
 Document status: **DRAFT**
+Contributors: List here people that commented and joined discussions in the referenced issues,aaaaaa123456789
 
 #### Conventions documentation
 
@@ -39,9 +40,18 @@ Use Binary Prefixes (Ki, Mi) for Bytes. E.g.:
 - Put a space between numbers and their unit (ISO).
 - Decimal numbers must be written with a decimal point instead of a comma.
 - Binary numbers must be accompanied by the "binary" word.
+- Other units (such as Hertz) may use the decimal prefixes (K = 1000, M = 1000000)
 
 References:
 - https://superuser.com/questions/938234/size-of-files-in-windows-os-its-kb-or-kb#comment1275467_938259
 
 Discussion:
 - [#76](https://github.com/gbdev/pandocs/issues/76), [#55](https://github.com/gbdev/pandocs/issues/55)
+
+
+#### 8 bits / 8-bit
+
+- "8 bits" and "8-bit" have different usages in the English language. The former is used when talking about the quantity ("a byte has 8 bits"), while the latter is used as an adjective ("8-bit bytes are nowadays standard"). "8bit" is obviously wrong, and "8 bit" is likewise incorrect.
+
+Discussion:
+- [#102](https://github.com/gbdev/pandocs/issues/102)
