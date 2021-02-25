@@ -1,17 +1,18 @@
 # Pan Docs document style guide
 
 Document status: **DRAFT**
-Contributors: List here people that commented and joined discussions in the referenced issues,aaaaaa123456789
 
-#### Conventions documentation
+Contributors: List here people that commented and joined discussions in the referenced issues, aaaaaa123456789
+
+### 1. Conventions documentation
 
 A short paragraph introducing and clarifying the conventions used in the document must be placed (and kept updated) in the top of the document.
 
-#### Monospaced text, code snippets, code boxes
+### 2. Monospaced text, code snippets, code boxes
 
 - No ligatures
 
-#### Pseudocode
+### 3. Pseudocode
 
 - Assignment: :=
 - Comparison: =, ≠, <, >, ≤, ≥
@@ -26,7 +27,7 @@ References:
 3. https://cs.wmich.edu/gupta/teaching/cs3310/sp18cs3310web/lecture%20notes%20cs3310/PseudocodeBasics.pdf
 4. https://en.wikipedia.org/wiki/Pseudocode#Mathematical_style_pseudocode
 
-#### Units and prefixes:
+### 4. Units and prefixes:
 
 Use Binary Prefixes (Ki, Mi) for Bytes. E.g.:
 
@@ -49,9 +50,16 @@ Discussion:
 - [#76](https://github.com/gbdev/pandocs/issues/76), [#55](https://github.com/gbdev/pandocs/issues/55)
 
 
-#### 8 bits / 8-bit
+### 5. 8 bits / 8-bit
 
 - "8 bits" and "8-bit" have different usages in the English language. The former is used when talking about the quantity ("a byte has 8 bits"), while the latter is used as an adjective ("8-bit bytes are nowadays standard"). "8bit" is obviously wrong, and "8 bit" is likewise incorrect.
 
 Discussion:
 - [#102](https://github.com/gbdev/pandocs/issues/102)
+
+### 6. Horizontal Blanking Interval, Vertical Blanking Interval
+
+- VBlank, HBlank
+
+Discussion:
+- [#94](https://github.com/gbdev/pandocs/issues/94)
