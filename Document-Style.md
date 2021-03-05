@@ -63,3 +63,14 @@ Discussion:
 
 Discussion:
 - [#94](https://github.com/gbdev/pandocs/issues/94)
+
+### 7. Mentioning models
+
+We use the console codenames, so:
+
+- DMG
+- SGB
+- MGB
+- SGB2
+- CGB
+- AGB
