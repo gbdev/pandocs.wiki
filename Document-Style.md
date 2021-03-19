@@ -74,3 +74,5 @@ We use the console codenames, so:
 - SGB2
 - CGB
 - AGB
+
+### 8. "tile map", not "tilemap"
