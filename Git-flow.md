@@ -1,3 +1,0 @@
-
-- No "update" commits messages, please. Describe what you changed and how.
-- Rebase/squash PR. No additional commits about formatting/typos/ ...
