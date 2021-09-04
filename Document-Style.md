@@ -18,7 +18,7 @@ A short paragraph introducing and clarifying the conventions used in the documen
 - Comparison: =, ≠, <, >, ≤, ≥
 - Arithmetic: +, −, ×, /, mod
 - Floor/ceiling: ⌊, ⌋, ⌈, ⌉.     a :=    ⌊b⌋    + ⌈c⌉
-- Logical: and, or
+- Logical: and, or, not
 - Sums, products: Σ Π
 
 References:
