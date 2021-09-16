@@ -76,3 +76,10 @@ We use the console codenames, so:
 - AGB
 
 ### 8. "tile map", not "tilemap"
+
+### 9. Numerical ranges
+
+Those should either be written out (1 to 42), or use an "n-dash" `–` (can also be written as the HTML entity `&ndash;`).
+
+Discussion:
+- [#341 (comment)](https://github.com/gbdev/pandocs/pull/341#discussion_r708681099)
