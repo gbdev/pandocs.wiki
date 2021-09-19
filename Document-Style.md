@@ -1,5 +1,3 @@
-# Pan Docs document style guide
-
 Document status: **DRAFT**
 
 Contributors: List here people that commented and joined discussions in the referenced issues, aaaaaa123456789
