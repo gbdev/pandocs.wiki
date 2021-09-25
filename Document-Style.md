@@ -73,7 +73,10 @@ We use the console codenames, so:
 - CGB
 - AGB
 
-### 8. "tile map", not "tilemap"
+### 8. Spacing and hyphenation of some terms
+
+- "tile map", not "tilemap"
+- "wavelength", not "wave length" ([#350 (comment)](https://github.com/gbdev/pandocs/pull/350#discussion_r709713631))
 
 ### 9. Numerical ranges
 
