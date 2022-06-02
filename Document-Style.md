@@ -1,7 +1,5 @@
 Document status: **DRAFT**
 
-Contributors: List here people that commented and joined discussions in the referenced issues, aaaaaa123456789
-
 ### 1. Conventions documentation
 
 A short paragraph introducing and clarifying the conventions used in the document must be placed (and kept updated) in the top of the document.
@@ -84,3 +82,7 @@ Those should either be written out (1 to 42), or use an "n-dash" `–` (can also
 
 Discussion:
 - [#341 (comment)](https://github.com/gbdev/pandocs/pull/341#discussion_r708681099)
+
+### 10. Spellings
+
+Use American English spellings and variants.
